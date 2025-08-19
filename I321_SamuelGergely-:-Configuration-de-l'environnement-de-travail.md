@@ -18,6 +18,7 @@ Dans le cas de webstorm : il faut aller dans les paramètres, dans la catégorie
 <img width="693" height="97" alt="image" src="https://github.com/user-attachments/assets/a36e8358-5707-4459-98e2-886e57ec679b" />
 
 Il faut ici télécharger (encore) le Node interpreter (je conseille la LTS, plus stable) et le npm se configurera automatiquement.
+Si le npm ne se configure pas automatiquement : vous pouvez indiquer au système l’adresse où trouver la bonne version.
 
 ## Webstorm
 Aller sur ce lien pour vérifier que votre licence prennent en charge webstorm : https://account.jetbrains.com/licenses .
