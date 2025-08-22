@@ -4,11 +4,11 @@ Aller sur ce lien : https://nodejs.org/fr/download et télécharger la version L
 
 Suiver les instructions et lancer l’installation de node.js.
 
-Dans le terminal de votre ordinateur : taper la commande suivante pour vérifier que la bonne version est installer.
+Dans le terminal de votre ordinateur : taper la commande ```node -v``` pour vérifier que la bonne version est installer.
 <img width="257" height="38" alt="image" src="https://github.com/user-attachments/assets/2d28631c-e3b0-4ef5-a275-801a6af46110" />
 
 ## Npm
-Dans un prompt de commande : lancer la commande suivante : npm install -g npm .
+Dans un prompt de commande : lancer la commande suivante : ```npm install -g npm``` .
 Cela installera npm sur votre environnement (sauf sur webstorm)
 
 <img width="504" height="169" alt="image" src="https://github.com/user-attachments/assets/b1bdd875-4e36-4891-b798-4a4824ade65c" />
@@ -40,6 +40,6 @@ Pour vérifier la version de webstorm : ouvrer Webstorm, cliquer sur les 3 ligne
 
 Dans ce lien : https://git-scm.com/downloads/win .
 Télécharger la version la plus récente (git indique que la version la plus récente est la 2.51.0 mais en réalité la version la plus récente est la 2.50.1).
-Une fois l'installeur télécharger : exécuter le puis suivez les instructions et installer git, une fois cela fait : ouvrer git bash sur votre bureau et taper la commande "git version".
+Une fois l'installeur télécharger : exécuter le puis suivez les instructions et installer git, une fois cela fait : ouvrer git bash sur votre bureau et taper la commande ```git version```.
 
 <img width="212" height="35" alt="image" src="https://github.com/user-attachments/assets/5d436a0a-a7f3-4c91-929c-efb23d62e914" />
