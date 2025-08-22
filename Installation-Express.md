@@ -15,3 +15,7 @@ Ensuite installer Express avec ```npm install express```.
 Ensuite, il faut lancez la commande ```npx express-generator```, celle ci va créer automatiquement la structure de base de votre app.
 
 <img width="430.5" height="318" alt="image" src="https://github.com/user-attachments/assets/d5b5d674-1014-4483-86b7-ac7a3d2ee79c" />
+
+
+<img width="634" height="297" alt="image" src="https://github.com/user-attachments/assets/c848170b-cc0a-4f8c-8a79-f7fc5b4e324f" />
+
