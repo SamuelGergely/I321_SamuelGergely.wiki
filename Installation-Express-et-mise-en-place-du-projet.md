@@ -19,3 +19,21 @@ Ensuite, il faut lancez la commande ```npx express-generator```, celle ci va cr�
 
 <img width="634" height="297" alt="image" src="https://github.com/user-attachments/assets/c848170b-cc0a-4f8c-8a79-f7fc5b4e324f" />
 
+## Adaptation du squelette
+À partir du squelette initialement généré, il vous faut modifier votre  architecture pour qu'il ressemble à ce qui suit.  
+
+```
+|  .env  
+|  .gitignore  
+|  app.js  
+|  package-lock.json  
+|  package.json  
+|  server.js  
+|--controllers  
+|     - users.js
+|--routes  
+|     - users.js  
+|--middleware  
+|     - errorHandler.js  
+|-¬routes  
+```
